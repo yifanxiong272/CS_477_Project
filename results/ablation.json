@@ -1,0 +1,194 @@
+{
+ "proved": {
+  "basic": 52,
+  "extended": 105
+ },
+ "lost": {
+  "eq": {
+   "basic": [
+    "bsearch#16",
+    "bubble_sort#2",
+    "bubble_sort#6",
+    "bubble_sort#15",
+    "bubble_sort#21",
+    "collatz#5",
+    "collatz#12",
+    "collatz#14",
+    "count_pos#8",
+    "digit_sum#6",
+    "fib#10",
+    "gcd#2",
+    "index_of#6",
+    "insertion_sort#1",
+    "int_log2#6",
+    "inversions#4",
+    "inversions#8",
+    "inversions#14",
+    "inversions#17",
+    "is_prime#20",
+    "isqrt#1",
+    "kadane#10",
+    "kadane#12",
+    "kadane#19",
+    "kadane#23",
+    "lower_bound#6",
+    "max_arr#1",
+    "max_arr#6",
+    "max_arr#11",
+    "mod_pow#6",
+    "mod_pow#12",
+    "naive_match#16",
+    "naive_match#20",
+    "naive_match#41",
+    "palindrome#3",
+    "power#8",
+    "reverse#3",
+    "sum_to#3",
+    "two_loops#8",
+    "two_loops#17",
+    "two_loops#20"
+   ],
+   "extended": [
+    "all_pos#6",
+    "arrays_equal#6",
+    "binom#8",
+    "bubble_early#7",
+    "bubble_early#11",
+    "bubble_early#15",
+    "bubble_early#18",
+    "bubble_early#25",
+    "clamp_all#6",
+    "clamp_all#9",
+    "clamp_all#17",
+    "collatz_max#5",
+    "collatz_max#12",
+    "collatz_max#14",
+    "collatz_max#20",
+    "common_sorted#16",
+    "common_sorted#25",
+    "count_eq#8",
+    "count_pairs_sum#4",
+    "count_pairs_sum#8",
+    "count_pairs_sum#14",
+    "dedup_sorted#1",
+    "dedup_sorted#13",
+    "digital_root#13",
+    "dot#8",
+    "dutch_flag#24",
+    "factorial#3",
+    "has_duplicate#2",
+    "has_duplicate#6",
+    "has_duplicate#14",
+    "int_cbrt#1",
+    "isqrt_bin#7",
+    "last_index#6",
+    "lcm#2",
+    "lex_compare#6",
+    "lex_compare#18",
+    "longest_inc#10",
+    "longest_inc#18",
+    "longest_run#10",
+    "longest_run#18",
+    "majority#10",
+    "majority#12",
+    "max_profit#3",
+    "max_profit#8",
+    "max_profit#13",
+    "max_profit#16",
+    "max_window#13",
+    "max_window#18",
+    "max_window#26",
+    "min_index#3",
+    "min_index#8",
+    "move_zeros#8",
+    "move_zeros#13",
+    "mul_by_add#8",
+    "partition#8",
+    "popcount#6",
+    "prefix_into#8",
+    "range_width#1",
+    "range_width#6",
+    "range_width#12",
+    "range_width#19",
+    "remove_val#8",
+    "reverse_copy#6",
+    "reverse_digits#6",
+    "rotate_left#6",
+    "second_max#2",
+    "second_max#11",
+    "second_max#18",
+    "second_max#24",
+    "selection_sort#6",
+    "selection_sort#14",
+    "selection_sort#17",
+    "sum_arr#8",
+    "sum_divisors#8",
+    "sum_divisors#10",
+    "sum_odd#3",
+    "sum_odd#12",
+    "triangular#3",
+    "triangular#8",
+    "two_sum_sorted#18",
+    "upper_bound#6"
+   ]
+  },
+  "eqrun": {
+   "basic": [
+    "insertion_sort#1"
+   ],
+   "extended": [
+    "common_sorted#16",
+    "factorial#3"
+   ]
+  },
+  "flag": {
+   "basic": [
+    "mod_pow#12"
+   ],
+   "extended": [
+    "common_sorted#16",
+    "common_sorted#25"
+   ]
+  },
+  "bound": {
+   "basic": [
+    "inversions#17",
+    "palindrome#3",
+    "reverse#3"
+   ],
+   "extended": [
+    "is_perfect#18",
+    "selection_sort#17",
+    "sum_divisors#10"
+   ]
+  },
+  "pair": {
+   "basic": [
+    "palindrome#3",
+    "reverse#3"
+   ],
+   "extended": [
+    "isqrt_bin#7"
+   ]
+  },
+  "agree": {
+   "basic": [
+    "naive_match#41"
+   ],
+   "extended": [
+    "bubble_early#18",
+    "common_sorted#16"
+   ]
+  },
+  "cond": {
+   "extended": [
+    "common_sorted#25"
+   ]
+  },
+  "mut": {
+   "extended": [
+    "common_sorted#25"
+   ]
+  }
+ }
+}

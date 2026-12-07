@@ -1,0 +1,1277 @@
+{
+"trials": 20000,
+"results": [
+{
+"fn": "abs_",
+"i": 0,
+"desc": "L2 cmp Lt->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.0
+},
+{
+"fn": "abs_",
+"i": 5,
+"desc": "L2 const 0->1",
+"differ": null,
+"hangs": 0,
+"seconds": 0.0
+},
+{
+"fn": "bsearch",
+"i": 16,
+"desc": "L11 cmp Lt->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.3
+},
+{
+"fn": "bubble_sort",
+"i": 2,
+"desc": "L4 cmp Lt->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 2.2
+},
+{
+"fn": "bubble_sort",
+"i": 6,
+"desc": "L4 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 2.2
+},
+{
+"fn": "bubble_sort",
+"i": 15,
+"desc": "L6 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 2.2
+},
+{
+"fn": "bubble_sort",
+"i": 21,
+"desc": "L7 cmp Gt->GtE",
+"differ": null,
+"hangs": 0,
+"seconds": 2.3
+},
+{
+"fn": "clamp",
+"i": 0,
+"desc": "L3 cmp Lt->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.2
+},
+{
+"fn": "clamp",
+"i": 7,
+"desc": "L5 cmp Gt->GtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.2
+},
+{
+"fn": "collatz",
+"i": 5,
+"desc": "L4 cmp NotEq->Gt",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "collatz",
+"i": 12,
+"desc": "L4 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "collatz",
+"i": 14,
+"desc": "L5 cmp Eq->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "count_pos",
+"i": 8,
+"desc": "L6 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.4
+},
+{
+"fn": "digit_sum",
+"i": 6,
+"desc": "L4 cmp Gt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.2
+},
+{
+"fn": "fib",
+"i": 10,
+"desc": "L6 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 7.4
+},
+{
+"fn": "gcd",
+"i": 2,
+"desc": "L3 cmp NotEq->Gt",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "index_of",
+"i": 6,
+"desc": "L5 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.4
+},
+{
+"fn": "insertion_sort",
+"i": 1,
+"desc": "L3 const 1->0",
+"differ": null,
+"hangs": 0,
+"seconds": 1.2
+},
+{
+"fn": "int_log2",
+"i": 6,
+"desc": "L4 cmp Gt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.3
+},
+{
+"fn": "inversions",
+"i": 4,
+"desc": "L6 cmp Lt->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 2.0
+},
+{
+"fn": "inversions",
+"i": 8,
+"desc": "L6 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 1.9
+},
+{
+"fn": "inversions",
+"i": 14,
+"desc": "L8 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 1.9
+},
+{
+"fn": "inversions",
+"i": 17,
+"desc": "L7 const 1->0",
+"differ": null,
+"hangs": 0,
+"seconds": 2.0
+},
+{
+"fn": "is_prime",
+"i": 20,
+"desc": "L6 cmp Eq->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.0
+},
+{
+"fn": "isqrt",
+"i": 1,
+"desc": "L3 const 0->-1",
+"differ": null,
+"hangs": 0,
+"seconds": 0.3
+},
+{
+"fn": "kadane",
+"i": 10,
+"desc": "L7 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.4
+},
+{
+"fn": "kadane",
+"i": 12,
+"desc": "L9 cmp Lt->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.4
+},
+{
+"fn": "kadane",
+"i": 19,
+"desc": "L11 cmp Gt->GtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.4
+},
+{
+"fn": "kadane",
+"i": 23,
+"desc": "L9 const 0->1",
+"differ": null,
+"hangs": 0,
+"seconds": 0.4
+},
+{
+"fn": "lower_bound",
+"i": 6,
+"desc": "L7 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.3
+},
+{
+"fn": "max2",
+"i": 2,
+"desc": "L2 cmp GtE->Gt",
+"differ": null,
+"hangs": 0,
+"seconds": 0.0
+},
+{
+"fn": "max_arr",
+"i": 1,
+"desc": "L5 const 1->0",
+"differ": null,
+"hangs": 0,
+"seconds": 0.4
+},
+{
+"fn": "max_arr",
+"i": 6,
+"desc": "L6 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.4
+},
+{
+"fn": "max_arr",
+"i": 11,
+"desc": "L7 cmp Gt->GtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.4
+},
+{
+"fn": "mid3",
+"i": 0,
+"desc": "L2 cmp LtE->Lt",
+"differ": null,
+"hangs": 0,
+"seconds": 0.0
+},
+{
+"fn": "mid3",
+"i": 5,
+"desc": "L8 cmp LtE->Lt",
+"differ": null,
+"hangs": 0,
+"seconds": 0.0
+},
+{
+"fn": "mid3",
+"i": 10,
+"desc": "L10 cmp LtE->Lt",
+"differ": null,
+"hangs": 0,
+"seconds": 0.0
+},
+{
+"fn": "mid3",
+"i": 15,
+"desc": "L3 cmp LtE->Lt",
+"differ": null,
+"hangs": 0,
+"seconds": 0.0
+},
+{
+"fn": "mid3",
+"i": 20,
+"desc": "L5 cmp LtE->Lt",
+"differ": null,
+"hangs": 0,
+"seconds": 0.0
+},
+{
+"fn": "mod_pow",
+"i": 6,
+"desc": "L4 cmp Gt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.8
+},
+{
+"fn": "mod_pow",
+"i": 12,
+"desc": "L5 cmp Eq->GtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.8
+},
+{
+"fn": "naive_match",
+"i": 16,
+"desc": "L8 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.9
+},
+{
+"fn": "naive_match",
+"i": 20,
+"desc": "L12 cmp Eq->GtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.9
+},
+{
+"fn": "naive_match",
+"i": 41,
+"desc": "L10 const 0->-1",
+"differ": null,
+"hangs": 0,
+"seconds": 1.0
+},
+{
+"fn": "palindrome",
+"i": 3,
+"desc": "L6 cmp Lt->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.2
+},
+{
+"fn": "power",
+"i": 8,
+"desc": "L5 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 8.4
+},
+{
+"fn": "reverse",
+"i": 3,
+"desc": "L5 cmp Lt->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.3
+},
+{
+"fn": "sign",
+"i": 9,
+"desc": "L4 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.0
+},
+{
+"fn": "sum_to",
+"i": 3,
+"desc": "L4 const 1->0",
+"differ": null,
+"hangs": 0,
+"seconds": 5.6
+},
+{
+"fn": "two_loops",
+"i": 8,
+"desc": "L6 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.7
+},
+{
+"fn": "two_loops",
+"i": 17,
+"desc": "L12 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.7
+},
+{
+"fn": "two_loops",
+"i": 20,
+"desc": "L7 cmp Gt->GtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.7
+},
+{
+"fn": "all_pos",
+"i": 6,
+"desc": "L4 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.1
+},
+{
+"fn": "arrays_equal",
+"i": 6,
+"desc": "L4 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.2
+},
+{
+"fn": "binom",
+"i": 8,
+"desc": "L5 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 3.3
+},
+{
+"fn": "bubble_early",
+"i": 7,
+"desc": "L5 cmp Lt->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 2.7
+},
+{
+"fn": "bubble_early",
+"i": 11,
+"desc": "L5 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 2.6
+},
+{
+"fn": "bubble_early",
+"i": 15,
+"desc": "L5 cmp Eq->GtE",
+"differ": null,
+"hangs": 0,
+"seconds": 2.6
+},
+{
+"fn": "bubble_early",
+"i": 18,
+"desc": "L6 const 0->-1",
+"differ": null,
+"hangs": 0,
+"seconds": 2.7
+},
+{
+"fn": "bubble_early",
+"i": 25,
+"desc": "L8 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 2.6
+},
+{
+"fn": "clamp_all",
+"i": 6,
+"desc": "L5 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.7
+},
+{
+"fn": "clamp_all",
+"i": 9,
+"desc": "L6 cmp Lt->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.7
+},
+{
+"fn": "clamp_all",
+"i": 17,
+"desc": "L8 cmp Gt->GtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.7
+},
+{
+"fn": "collatz_max",
+"i": 5,
+"desc": "L5 cmp NotEq->Gt",
+"differ": null,
+"hangs": 0,
+"seconds": 0.9
+},
+{
+"fn": "collatz_max",
+"i": 12,
+"desc": "L5 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.8
+},
+{
+"fn": "collatz_max",
+"i": 14,
+"desc": "L6 cmp Eq->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.8
+},
+{
+"fn": "collatz_max",
+"i": 20,
+"desc": "L10 cmp Gt->GtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.8
+},
+{
+"fn": "common_sorted",
+"i": 11,
+"desc": "L7 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.7
+},
+{
+"fn": "common_sorted",
+"i": 16,
+"desc": "L7 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.7
+},
+{
+"fn": "common_sorted",
+"i": 25,
+"desc": "L12 cmp Lt->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.7
+},
+{
+"fn": "count_eq",
+"i": 8,
+"desc": "L5 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.4
+},
+{
+"fn": "count_pairs_sum",
+"i": 4,
+"desc": "L5 cmp Lt->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 2.4
+},
+{
+"fn": "count_pairs_sum",
+"i": 8,
+"desc": "L5 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 2.4
+},
+{
+"fn": "count_pairs_sum",
+"i": 14,
+"desc": "L7 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 2.4
+},
+{
+"fn": "days_in_month",
+"i": 36,
+"desc": "L4 cmp Eq->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 2.0
+},
+{
+"fn": "days_in_month",
+"i": 56,
+"desc": "L4 cmp NotEq->Gt",
+"differ": null,
+"hangs": 0,
+"seconds": 2.0
+},
+{
+"fn": "days_in_month",
+"i": 60,
+"desc": "L4 cmp Eq->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 2.1
+},
+{
+"fn": "dedup_sorted",
+"i": 1,
+"desc": "L4 cmp Eq->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.4
+},
+{
+"fn": "dedup_sorted",
+"i": 8,
+"desc": "L7 const 1->0",
+"differ": null,
+"hangs": 0,
+"seconds": 0.4
+},
+{
+"fn": "dedup_sorted",
+"i": 13,
+"desc": "L8 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.4
+},
+{
+"fn": "digital_root",
+"i": 13,
+"desc": "L5 cmp Gt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.3
+},
+{
+"fn": "dot",
+"i": 8,
+"desc": "L5 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "dutch_flag",
+"i": 24,
+"desc": "L13 cmp Eq->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "factorial",
+"i": 3,
+"desc": "L4 const 2->1",
+"differ": null,
+"hangs": 0,
+"seconds": 8.2
+},
+{
+"fn": "has_duplicate",
+"i": 2,
+"desc": "L4 cmp Lt->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.7
+},
+{
+"fn": "has_duplicate",
+"i": 6,
+"desc": "L4 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.7
+},
+{
+"fn": "has_duplicate",
+"i": 14,
+"desc": "L6 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.8
+},
+{
+"fn": "int_cbrt",
+"i": 1,
+"desc": "L3 const 0->-1",
+"differ": null,
+"hangs": 0,
+"seconds": 0.3
+},
+{
+"fn": "is_palindrome_num",
+"i": 6,
+"desc": "L5 cmp Gt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.3
+},
+{
+"fn": "is_perfect",
+"i": 18,
+"desc": "L6 cmp Eq->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 3.3
+},
+{
+"fn": "isqrt_bin",
+"i": 7,
+"desc": "L5 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.4
+},
+{
+"fn": "last_index",
+"i": 6,
+"desc": "L5 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.4
+},
+{
+"fn": "lcm",
+"i": 2,
+"desc": "L4 cmp NotEq->Gt",
+"differ": null,
+"hangs": 0,
+"seconds": 5.0
+},
+{
+"fn": "leap_year",
+"i": 1,
+"desc": "L3 cmp Eq->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.2
+},
+{
+"fn": "leap_year",
+"i": 6,
+"desc": "L5 cmp Eq->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.3
+},
+{
+"fn": "leap_year",
+"i": 11,
+"desc": "L7 cmp Eq->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.2
+},
+{
+"fn": "lex_compare",
+"i": 6,
+"desc": "L4 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.2
+},
+{
+"fn": "lex_compare",
+"i": 18,
+"desc": "L7 cmp Gt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.2
+},
+{
+"fn": "longest_inc",
+"i": 10,
+"desc": "L7 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "longest_inc",
+"i": 18,
+"desc": "L12 cmp Gt->GtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "longest_run",
+"i": 10,
+"desc": "L7 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "longest_run",
+"i": 18,
+"desc": "L12 cmp Gt->GtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "majority",
+"i": 10,
+"desc": "L6 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.4
+},
+{
+"fn": "majority",
+"i": 12,
+"desc": "L7 cmp Eq->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.4
+},
+{
+"fn": "max_profit",
+"i": 3,
+"desc": "L6 const 1->0",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "max_profit",
+"i": 8,
+"desc": "L7 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "max_profit",
+"i": 13,
+"desc": "L8 cmp Gt->GtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "max_profit",
+"i": 16,
+"desc": "L10 cmp Lt->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "max_window",
+"i": 13,
+"desc": "L8 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "max_window",
+"i": 18,
+"desc": "L12 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "max_window",
+"i": 26,
+"desc": "L14 cmp Gt->GtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "min_index",
+"i": 3,
+"desc": "L5 const 1->0",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "min_index",
+"i": 8,
+"desc": "L6 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "move_zeros",
+"i": 8,
+"desc": "L5 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.4
+},
+{
+"fn": "move_zeros",
+"i": 13,
+"desc": "L10 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.4
+},
+{
+"fn": "mul_by_add",
+"i": 8,
+"desc": "L5 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 5.8
+},
+{
+"fn": "partition",
+"i": 8,
+"desc": "L7 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.6
+},
+{
+"fn": "popcount",
+"i": 6,
+"desc": "L4 cmp Gt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.3
+},
+{
+"fn": "power_of_two",
+"i": 1,
+"desc": "L3 cmp Eq->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.3
+},
+{
+"fn": "power_of_two",
+"i": 6,
+"desc": "L5 cmp Eq->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.3
+},
+{
+"fn": "prefix_into",
+"i": 8,
+"desc": "L5 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "range_width",
+"i": 1,
+"desc": "L6 const 1->0",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "range_width",
+"i": 6,
+"desc": "L7 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "range_width",
+"i": 12,
+"desc": "L8 cmp Lt->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "range_width",
+"i": 19,
+"desc": "L10 cmp Gt->GtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "remove_val",
+"i": 8,
+"desc": "L5 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.4
+},
+{
+"fn": "reverse_copy",
+"i": 6,
+"desc": "L4 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.4
+},
+{
+"fn": "reverse_digits",
+"i": 6,
+"desc": "L4 cmp Gt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.3
+},
+{
+"fn": "rotate_left",
+"i": 6,
+"desc": "L6 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "sat_add",
+"i": 3,
+"desc": "L3 cmp Gt->GtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.0
+},
+{
+"fn": "sat_add",
+"i": 6,
+"desc": "L5 cmp Lt->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.0
+},
+{
+"fn": "sat_add",
+"i": 12,
+"desc": "L3 const 1000->999",
+"differ": null,
+"hangs": 0,
+"seconds": 0.0
+},
+{
+"fn": "sat_add",
+"i": 16,
+"desc": "L5 const 1000->999",
+"differ": null,
+"hangs": 0,
+"seconds": 0.0
+},
+{
+"fn": "second_max",
+"i": 2,
+"desc": "L6 cmp Gt->GtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "second_max",
+"i": 11,
+"desc": "L11 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "second_max",
+"i": 18,
+"desc": "L12 cmp Gt->GtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "second_max",
+"i": 24,
+"desc": "L15 cmp Gt->GtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.5
+},
+{
+"fn": "selection_sort",
+"i": 6,
+"desc": "L4 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 2.5
+},
+{
+"fn": "selection_sort",
+"i": 14,
+"desc": "L7 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 2.5
+},
+{
+"fn": "selection_sort",
+"i": 17,
+"desc": "L6 const 1->0",
+"differ": null,
+"hangs": 0,
+"seconds": 2.7
+},
+{
+"fn": "sum_arr",
+"i": 8,
+"desc": "L5 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.3
+},
+{
+"fn": "sum_divisors",
+"i": 8,
+"desc": "L5 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 5.4
+},
+{
+"fn": "sum_divisors",
+"i": 10,
+"desc": "L6 cmp Eq->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 5.4
+},
+{
+"fn": "sum_odd",
+"i": 3,
+"desc": "L4 const 1->0",
+"differ": null,
+"hangs": 0,
+"seconds": 5.4
+},
+{
+"fn": "sum_odd",
+"i": 12,
+"desc": "L6 cmp Eq->GtE",
+"differ": null,
+"hangs": 0,
+"seconds": 5.4
+},
+{
+"fn": "triangle",
+"i": 0,
+"desc": "L2 bool",
+"differ": null,
+"hangs": 0,
+"seconds": 0.1
+},
+{
+"fn": "triangle",
+"i": 6,
+"desc": "L2 cmp LtE->Lt",
+"differ": null,
+"hangs": 0,
+"seconds": 0.0
+},
+{
+"fn": "triangle",
+"i": 9,
+"desc": "L2 cmp LtE->Eq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.1
+},
+{
+"fn": "triangle",
+"i": 11,
+"desc": "L2 cmp LtE->Lt",
+"differ": null,
+"hangs": 0,
+"seconds": 0.1
+},
+{
+"fn": "triangle",
+"i": 14,
+"desc": "L2 cmp LtE->Eq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.1
+},
+{
+"fn": "triangle",
+"i": 16,
+"desc": "L2 cmp LtE->Lt",
+"differ": null,
+"hangs": 0,
+"seconds": 0.1
+},
+{
+"fn": "triangle",
+"i": 19,
+"desc": "L2 cmp LtE->Eq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.1
+},
+{
+"fn": "triangle",
+"i": 70,
+"desc": "L2 const 0->-1",
+"differ": null,
+"hangs": 0,
+"seconds": 0.0
+},
+{
+"fn": "triangle",
+"i": 72,
+"desc": "L2 const 0->-1",
+"differ": null,
+"hangs": 0,
+"seconds": 0.0
+},
+{
+"fn": "triangle",
+"i": 74,
+"desc": "L2 const 0->-1",
+"differ": null,
+"hangs": 0,
+"seconds": 0.1
+},
+{
+"fn": "triangular",
+"i": 3,
+"desc": "L4 const 0->-1",
+"differ": null,
+"hangs": 0,
+"seconds": 4.9
+},
+{
+"fn": "triangular",
+"i": 8,
+"desc": "L5 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 4.8
+},
+{
+"fn": "two_sum_sorted",
+"i": 18,
+"desc": "L10 cmp Lt->LtE",
+"differ": null,
+"hangs": 0,
+"seconds": 0.4
+},
+{
+"fn": "upper_bound",
+"i": 6,
+"desc": "L6 cmp Lt->NotEq",
+"differ": null,
+"hangs": 0,
+"seconds": 0.2
+}
+]
+}
